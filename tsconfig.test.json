@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": ["vitest/globals"],
+    "noEmit": true
+  },
+  "include": [
+    "src",
+    "test",
+    "*.config.ts",
+    "src/global.d.ts",
+    "vitest.config.mts"
+  ]
+}
